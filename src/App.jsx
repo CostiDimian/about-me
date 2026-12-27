@@ -5,17 +5,14 @@ import {
   FaCopy,
   FaCheck,
   FaArrowDown,
-  FaCode,
-  FaChevronDown,
 } from "react-icons/fa6";
-import { profile, skills, links } from "./config";
+import { profile, links } from "./config";
 import Particles from "./components/Particles";
 import Avatar from "./components/Avatar";
 import SocialLink from "./components/SocialLink";
 
 export default function App() {
   const [copied, setCopied] = useState(false);
-  const [showSkills, setShowSkills] = useState(false);
 
   // Lumina din fundal urmărește cursorul
   useEffect(() => {
@@ -82,39 +79,6 @@ export default function App() {
 
         {profile.bio && (
           <p className="bio reveal" style={{ "--d": "220ms" }}>{profile.bio}</p>
-        )}
-
-        {skills.length > 0 && (
-          <section className="section reveal" style={{ "--d": "280ms" }}>
-            <button
-              type="button"
-              className="expand-btn"
-              aria-expanded={showSkills}
-              aria-controls="skills"
-              onClick={() => setShowSkills((v) => !v)}
-            >
-              <span className="expand-label">
-                <FaCode /> Expertiză
-              </span>
-              <span className="expand-meta">
-                {skills.length} tehnologii
-                <FaChevronDown className="expand-icon" />
-              </span>
-            </button>
-
-            <div id="skills" className={`collapse ${showSkills ? "is-open" : ""}`} inert={!showSkills}>
-              <div className="collapse-inner">
-                <ul className="skills">
-                  {skills.map(({ name, icon: Icon, color }, i) => (
-                    <li key={name} className="skill" style={{ "--c": color, "--i": i }}>
-                      <Icon className="skill-icon" />
-                      <span>{name}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </section>
         )}
 
         <section className="section reveal" style={{ "--d": "340ms" }}>

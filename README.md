@@ -1,5 +1,5 @@
 # About me
 
-Pagina mea de profil: cine sunt, ce tehnologii folosesc și unde mă găsești.
+Pagina mea de profil: cine sunt și unde mă găsești.
 
-**Live:** https://constantyn-silvian.github.io/about-me/
+**Live:** https://costidimian.github.io/about-me/
