@@ -1,3 +1,5 @@
-# About me
+# Salut, sunt Costi! 👋
 
-My personal page: [costidimian.me](https://costidimian.me)
+Aceasta este pagina mea personală: cine sunt, cum mă poți contacta și unde mă găsești online.
+
+**👉 [costidimian.me](https://costidimian.me)**
